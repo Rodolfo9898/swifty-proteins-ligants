@@ -1,0 +1,15 @@
+# Only run.sh, sources/ (its modules in sources/sh/ and the archive), this file and the README are kept in git. The list itself
+# (ligands.txt, one id per line) is extracted from sources/ligands.txt by run.sh, so it is ignored, and so is everything a program
+# writes next to it. To keep one more file at the root, add a line "!/name" below.
+/*
+!/.gitignore
+!/README.md
+!/run.sh
+!/sources/
+
+# Editors and OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
